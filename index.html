@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Липа — цветочная студия. Выберите букет и оформите демо-заявку на доставку.">
+<title>Липа — цветочная студия</title>
+<link rel="stylesheet" href="styles.css">
+<script src="content.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="demo-banner">демо сайт для Андрея - по заказу &quot;Сайт цветочного магазина&quot;</div>
+<header class="shell header">
+<a class="wordmark" href="#" aria-label="Липа, главная"><span aria-hidden="true">✿</span> <span data-brand>Липа</span></a>
+<nav aria-label="Навигация"><a href="#catalog">Букеты</a><a href="#reviews">Отзывы</a><a href="#order">Доставка</a></nav>
+<a class="header-action" href="#request">Оставить заявку</a>
+</header>
+<main>
+<section class="hero shell" aria-labelledby="hero-title">
+<div class="hero-copy">
+<p class="eyebrow" data-hero-label></p>
+<h1 id="hero-title" data-hero-title></h1>
+<p class="intro" data-hero-text></p>
+<a class="button" href="#catalog">Смотреть букеты</a>
+</div>
+<div class="hero-media"><img data-hero-image width="627" height="627" fetchpriority="high" alt=""></div>
+</section>
+<section id="catalog" class="shell section" aria-labelledby="catalog-title">
+<div class="section-head"><div><p class="eyebrow">Каталог</p><h2 id="catalog-title">Любимые букеты</h2></div><p>Для особого дня и просто так.</p></div>
+<div class="grid" data-catalog></div>
+</section>
+<section class="benefit-section" aria-labelledby="benefit-title">
+<div class="shell section">
+<p class="eyebrow">Цветочная студия «<span data-brand>Липа</span>»</p>
+<h2 id="benefit-title">Позаботимся о деталях</h2>
+<div class="grid benefits" data-benefits></div>
+</div>
+</section>
+<section id="reviews" class="shell section" aria-labelledby="reviews-title">
+<div class="section-head"><div><p class="eyebrow">Отзывы</p><h2 id="reviews-title">Что говорят покупатели</h2></div><p>Примеры отзывов для демоверсии.</p></div>
+<div class="grid reviews" data-reviews></div>
+</section>
+<section id="order" class="shell section order" aria-labelledby="order-title">
+<div><p class="eyebrow">Доставка</p><h2 id="order-title">Как сделать заказ</h2><ol data-steps></ol></div>
+<div class="request" id="request">
+<h2>Оставить заявку</h2>
+<p id="demo-note">Демонстрационная форма. Данные никуда не отправляются.</p>
+<form aria-describedby="demo-note">
+<div class="fields"><label>Имя<input name="name" autocomplete="name" required maxlength="80" placeholder="Ваше имя"></label>
+<label>Телефон<input name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="+7 (___) ___-__-__"></label></div>
+<label>Букет<select name="bouquet"><option value="">Помогите выбрать</option></select></label>
+<label>Комментарий <span class="optional">по желанию</span><textarea name="comment" rows="2" maxlength="500" placeholder="Дата, адрес или пожелания"></textarea></label>
+<fieldset><legend>Канал отправки в демо</legend>
+<label><input type="radio" name="channel" value="Telegram" checked> Telegram</label>
+<label><input type="radio" name="channel" value="Почта"> Почта</label>
+</fieldset>
+<button class="button" type="submit">Отправить заявку</button>
+<p class="status" role="status" hidden></p>
+</form>
+</div>
+</section>
+</main>
+<footer class="shell footer"><a class="wordmark" href="#">✿ <span data-brand>Липа</span></a><p>Демо цветочной студии</p><a href="#catalog">К букетам</a></footer>
+</body>
+</html>
